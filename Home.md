@@ -1,6 +1,6 @@
 # Welcome to the pervo-scanner wiki!
 
-
+**Made in russia** 
 main file: [/main/main.c](https://github.com/Zeruk/pervo-scanner/blob/master/main/main.c)
 
 ## Modules:
